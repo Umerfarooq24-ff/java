@@ -128,3 +128,55 @@ else if (amt1 >= 5000) alert("20% discount");
 else if (amt1 >= 2000) alert("10% discount");
 else alert("No discount");
 
+// Driving Age and License Check
+let age = parseInt(prompt("Enter your age:"));
+let license = prompt("Do you have a license? (Yes/No)");
+
+if (isNaN(age) || age < 0) {
+    alert("Valid age dalo!");
+} else if (license === null) {
+    alert("License status dalo!");
+} else {
+    const lic = license.trim().toLowerCase();
+    if (age >= 18 && lic === "yes") alert("Eligible to drive");
+    else if (age < 18 && lic === "yes") alert("Not eligible to drive by age");
+    else alert("You need a license to drive");
+}
+
+
+// Loan Eligibility
+let salary = parseInt(prompt("Enter your salary:"));
+let credit = parseInt(prompt("Enter your credit score:"));
+
+if (isNaN(salary) || isNaN(credit)) alert("Valid salary/score!");
+else if (salary >= 50000 && credit >= 700) alert("Loan Approved");
+else if (salary >= 50000 || credit >= 700) alert("Loan Pending");
+else alert("Loan Denied");
+
+
+// Working Hours & Overtime Pay
+let hours = parseInt(prompt("Enter working hours:"));
+let rate = parseInt(prompt("Enter hourly rate:"));
+
+if (isNaN(hours) || isNaN(rate)) alert("Valid input!");
+else if (hours > 40 && rate > 200) alert("Overtime pay applicable");
+else if (hours > 40 && rate <= 200) alert("No overtime pay");
+else alert("No overtime");
+
+
+// School Grade Check
+let marks = parseInt(prompt("Enter marks:"));
+let attendance = parseInt(prompt("Enter attendance percentage:"));
+
+if (isNaN(marks) || isNaN(attendance)) {
+    alert("Valid marks/attendance!");
+} else if (marks >= 75 && attendance >= 80) {
+    alert("Good student");
+} else if (marks >= 75 && attendance < 80) {
+    alert("Needs to improve attendance");
+} else if (marks < 75 && attendance >= 80) {
+    alert("Needs to improve marks");
+} else {
+    alert("Needs improvement in both");
+}
+
